@@ -1,0 +1,31 @@
+{
+  "name": "swift-kotlin-wire",
+  "version": "0.1.0",
+  "description": "Zero-dependency single-source Swift <-> Kotlin <-> TypeScript wire-contract codegen and compile-time 7-language L.swift / strings.xml localization toolkit.",
+  "type": "module",
+  "bin": {
+    "skwire": "./bin/skwire.mjs",
+    "l10n": "./bin/l10n.mjs"
+  },
+  "scripts": {
+    "generate:example": "node bin/skwire.mjs generate examples/arena-contract/wire.config.json && node bin/l10n.mjs generate examples/arena-contract/l10n.catalog.json",
+    "check:example": "node bin/skwire.mjs check examples/arena-contract/wire.config.json && node bin/l10n.mjs check examples/arena-contract/l10n.catalog.json",
+    "test": "node test/run-tests.mjs"
+  },
+  "keywords": [
+    "swift",
+    "kotlin",
+    "typescript",
+    "firestore",
+    "wire-contract",
+    "codegen",
+    "localization",
+    "ios",
+    "android"
+  ],
+  "author": "Vincent So <https://outsmartchad.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

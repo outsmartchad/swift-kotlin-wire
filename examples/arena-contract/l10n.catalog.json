@@ -1,0 +1,57 @@
+{
+  "locales": [
+    { "code": "en", "swiftCase": "en", "androidDir": "values", "displayName": "English" },
+    { "code": "zh-HK", "swiftCase": "zhHK", "androidDir": "values-zh-rHK", "displayName": "廣東話" },
+    { "code": "zh-TW", "swiftCase": "zhTW", "androidDir": "values-zh-rTW", "displayName": "繁體中文" },
+    { "code": "zh-CN", "swiftCase": "zhCN", "androidDir": "values-zh-rCN", "displayName": "简体中文" },
+    { "code": "ja", "swiftCase": "ja", "androidDir": "values-ja", "displayName": "日本語" },
+    { "code": "th", "swiftCase": "th", "androidDir": "values-th", "displayName": "ไทย" },
+    { "code": "fil", "swiftCase": "fil", "androidDir": "values-fil", "displayName": "Filipino" }
+  ],
+  "entries": [
+    {
+      "key": "appReady",
+      "values": {
+        "en": "Ready to Launch",
+        "zh-HK": "準備開射",
+        "zh-TW": "準備發射",
+        "zh-CN": "准备发射",
+        "ja": "シュート準備完了",
+        "th": "พร้อมชู้ตแล้ว",
+        "fil": "Handa nang Mag-launch"
+      }
+    },
+    {
+      "key": "launchRecorded",
+      "params": [
+        { "name": "count", "type": "Int" },
+        { "name": "peakRPM", "type": "Int" }
+      ],
+      "values": {
+        "en": "Launch #{count} recorded — peak {peakRPM} RPM",
+        "zh-HK": "已記錄第 {count} 射 — 最高轉速 {peakRPM} RPM",
+        "zh-TW": "已記錄第 {count} 次發射 — 最高轉速 {peakRPM} RPM",
+        "zh-CN": "已记录第 {count} 次发射 — 最高转速 {peakRPM} RPM",
+        "ja": "第{count}回シュート記録 — 最高 {peakRPM} RPM",
+        "th": "บันทึกการชู้ตครั้งที่ {count} — สูงสุด {peakRPM} RPM",
+        "fil": "Naitala ang Launch #{count} — rurok na {peakRPM} RPM"
+      }
+    },
+    {
+      "key": "playerJoined",
+      "params": [
+        { "name": "playerName", "type": "String" },
+        { "name": "slotsLeft", "type": "Int" }
+      ],
+      "values": {
+        "en": "{playerName} joined the arena ({slotsLeft} slots left)",
+        "zh-HK": "{playerName} 加入咗戰場（剩餘 {slotsLeft} 個位）",
+        "zh-TW": "{playerName} 已加入對戰（尚餘 {slotsLeft} 個名額）",
+        "zh-CN": "{playerName} 已加入对战（剩余 {slotsLeft} 个名额）",
+        "ja": "{playerName}が参加しました（残り{slotsLeft}枠）",
+        "th": "{playerName} เข้าร่วมสนามแล้ว (เหลืออีก {slotsLeft} ที่)",
+        "fil": "Sumali si {playerName} sa arena ({slotsLeft} puwesto na lang)"
+      }
+    }
+  ]
+}

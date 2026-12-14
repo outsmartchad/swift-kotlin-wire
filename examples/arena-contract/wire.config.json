@@ -1,0 +1,65 @@
+{
+  "namespace": {
+    "kotlinPackage": "com.outsmartchad.arena.wire"
+  },
+  "enums": [
+    {
+      "name": "AwardTier",
+      "fallback": "bronze",
+      "cases": [
+        { "name": "bronze", "wire": "bronze" },
+        { "name": "silver", "wire": "silver" },
+        { "name": "gold", "wire": "gold" },
+        { "name": "champion", "wire": "champion" }
+      ]
+    },
+    {
+      "name": "MatchStatus",
+      "fallback": "open",
+      "cases": [
+        { "name": "open", "wire": "open" },
+        { "name": "inProgress", "wire": "in_progress", "aliases": ["inProgress", "ACTIVE"] },
+        { "name": "completed", "wire": "completed", "aliases": ["COMPLETED"] },
+        { "name": "cancelled", "wire": "cancelled" }
+      ]
+    },
+    {
+      "name": "CatalogTag",
+      "fallback": "standard",
+      "cases": [
+        { "name": "standard", "wire": "BX" },
+        { "name": "unique", "wire": "UX" },
+        { "name": "custom", "wire": "CX" },
+        { "name": "limited", "wire": "LIMITED" },
+        { "name": "convention", "wire": "CONVENTION" }
+      ]
+    },
+    {
+      "name": "EmblemArt",
+      "fallback": "crimsonBlade",
+      "cases": [
+        { "name": "crimsonBlade", "wire": "crimson_blade", "aliases": ["redBlade", "bladeRed"] },
+        { "name": "azureShield", "wire": "azure_shield", "aliases": ["blueShield"] },
+        { "name": "goldenCrown", "wire": "golden_crown" }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "name": "ArenaMatch",
+      "collection": "matches",
+      "fields": [
+        { "name": "id", "type": "string" },
+        { "name": "title", "type": "string" },
+        { "name": "status", "type": "enum:MatchStatus", "default": "open" },
+        { "name": "awardTier", "type": "enum:AwardTier", "optional": true },
+        { "name": "tags", "type": "enum:CatalogTag[]" },
+        { "name": "isVerified", "type": "bool", "default": false },
+        { "name": "isPublic", "type": "bool", "default": true },
+        { "name": "maxPlayers", "type": "int", "default": 16 },
+        { "name": "peakRPM", "type": "int", "optional": true },
+        { "name": "winnerUID", "type": "string", "optional": true }
+      ]
+    }
+  ]
+}
